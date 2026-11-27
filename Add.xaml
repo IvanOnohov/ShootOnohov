@@ -1,0 +1,33 @@
+﻿<Window x:Class="ShootOnohov.Add"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ShootOnohov"
+        mc:Ignorable="d" WindowStartupLocation="CenterScreen"
+        Title="Add" Height="400" Width="400" Icon="/Image/Icon.ico">
+    <Grid>
+        <StackPanel Margin="10">
+            <TextBlock Text="Фото (URL):"/>
+            <TextBox x:Name="tbPhoto"></TextBox>
+            <TextBlock Text="Название товара:"/>
+            <TextBox x:Name="tbName" ></TextBox>
+            <TextBlock Text="Количество:"/>
+            <TextBox x:Name="tbQuantity" ></TextBox>
+            <TextBlock Text="Страна привоза:"/>
+            <TextBox x:Name="tbCountry"></TextBox>
+            <TextBlock Text="Категория:"/>
+            <TextBox x:Name="tbCategory" ></TextBox>
+            <TextBlock Text="Описание:"/>
+            <TextBox x:Name="tbDescription" ></TextBox>
+            <TextBlock Text="Цена:"/>
+            <TextBox x:Name="tbPrice" ></TextBox>
+            <TextBlock />
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Добавить" Margin="30,0" Height="30" Background="#00FA9A" Width="120" Click="BtnAdd_Click"/>
+                <Button Content="Отмена" Margin="30,0" Height="30" Background="#00FA9A" Width="120" Click="BtnBack_Click"/>
+            </StackPanel>
+            
+        </StackPanel>
+    </Grid>
+</Window>
